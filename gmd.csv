@@ -79309,25 +79309,32 @@ de son plein gré.
 
 Ou peut-être n'était-ce pas de la confusion, mais de la
 tristesse. Quoi qu'il en soit, je ne peux à présent que prier
-pour sa sécurité.",ui\00_message\history\001\q00000012.gmd,\ui\history\history_data_001.arc,history_data_001.arc,0,,History Text,"Mayleaf a de nouveau disparu. L'Arisen qui nous avait aidés
-auparavant participe encore aux recherches. Sa véritable identité
-doit rester absolument secrète. Nous avons aussi envoyé Klaus
-afin de l'éloigner des documents anciens interdits.
+pour sa sécurité.",ui\00_message\history\001\q00000012.gmd,\ui\history\history_data_001.arc,history_data_001.arc,0,,History Text,"Mayleaf a de nouveau disparu. L'Arisen qui
+nous avait aidés auparavant participe
+encore aux recherches. Sa véritable
+identité doit rester absolument secrète.
+Nous avons aussi envoyé Klaus afin de
+l'éloigner des documents anciens
+interdits.
 
-Tous trois semblent bien s'entendre. J'ai eu l'intuition que les
-événements à venir au Temple tourneraient autour d'eux.
+Tous trois semblent bien s'entendre. J'ai
+eu l'intuition que les événements à venir
+au Temple tourneraient autour d'eux.
 
-À son retour, l'Arisen nous a appris que Mayleaf avait été
-confiée à un jeune elfe.
+À son retour, l'Arisen nous a appris que
+Mayleaf avait été confiée à un jeune elfe.
 
-J'ai ressenti de la colère et de la confusion. De la colère parce
-que personne n'avait tenu compte de l'urgence de mes instructions
-; de la confusion en apprenant que Mayleaf avait quitté le Temple
-de son plein gré.
+J'ai ressenti de la colère et de la
+confusion. De la colère parce que personne
+n'avait tenu compte de l'urgence de mes
+instructions ; de la confusion en
+apprenant que Mayleaf avait quitté le
+Temple de son plein gré.
 
-Ou peut-être n'était-ce pas de la confusion, mais de la
-tristesse. Quoi qu'il en soit, je ne peux à présent que prier
-pour sa sécurité."
+Ou peut-être n'était-ce pas de la
+confusion, mais de la tristesse. Quoi
+qu'il en soit, je ne peux à présent que
+prier pour sa sécurité."
 0,HISTORY_STEP_43,"　長すぎるメイリーフの不在に何か行動を起こすべき
 だと考えた頃、クラウスとレオもまた行動を起こした
 ようだ
@@ -104430,26 +104437,18 @@ dans la région ? J'espère qu'elle aimera le
 jaune."
 0,,"――それにしても
 少し前から《古の祭祀場》での魔物報告が
-相次いでいる","La mek ! Je suis arrivé hier ! Le commandant
-Heinz m'a demandé si j'étais prêt à servir le
-royaume, alors j'lui ai demandé ce qu'il voulait
-manger… Il m'a crié dessus ! J'comprends rien à
-ce monsieur. Franchement, elle est nulle cette
-armure ! Pourquoi elle est pas jaune ?!",ui\00_message\npc\base\n1017.gmd,\npc\n1017.arc,n1017.arc,4,Logan,Incidental Dialogue,"La mek ! Je suis arrivé hier ! Le commandant
-Heinz m'a demandé si j'étais prêt à servir le
-royaume, alors j'lui ai demandé ce qu'il voulait
-manger… Il m'a crié dessus ! J'comprends rien à
-ce monsieur. Franchement, elle est nulle cette
-armure ! Pourquoi elle est pas jaune ?!"
+相次いでいる","La mek ! Je suis arrivé hier ! Le commandant Heinz
+m'a demandé si j'étais prêt à servir le royaume,
+alors j'lui ai demandé ce qu'il voulait manger… Il
+m'a crié dessus ! J'comprends rien à ce monsieur.",ui\00_message\npc\base\n1017.gmd,\npc\n1017.arc,n1017.arc,4,Logan,Incidental Dialogue,"La mek ! Je suis arrivé hier ! Le commandant Heinz
+m'a demandé si j'étais prêt à servir le royaume,
+alors j'lui ai demandé ce qu'il voulait manger… Il
+m'a crié dessus ! J'comprends rien à ce monsieur."
 0,,"竜力が淀みやすい場所だとは聞いていたが
 こうも続くとは――
-お互い気が抜けんな","Il paraît que la puissance draconique
-stagne souvent en ce lieu, mais je ne
-pensais pas que cela durerait autant.
-Restons vigilants.",ui\00_message\npc\base\n1017.gmd,\npc\n1017.arc,n1017.arc,5,Logan,Incidental Dialogue,"Il paraît que la puissance draconique
-stagne souvent en ce lieu, mais je ne
-pensais pas que cela durerait autant.
-Restons vigilants."
+お互い気が抜けんな","Franchement, elle est nulle cette armure !
+Pourquoi elle est pas jaune ?!",ui\00_message\npc\base\n1017.gmd,\npc\n1017.arc,n1017.arc,5,Logan,Incidental Dialogue,"Franchement, elle est nulle cette armure !
+Pourquoi elle est pas jaune ?!"
 0,,"あまり話しかけてくれるなよ？
 団には覚者を良く思わない者が多いからな","Ah, et vous savez j'ai réussi à enlever mon
 casque ? Ça faisait trois jours que je mangeais
@@ -104457,11 +104456,11 @@ ma Marmite par les trous des yeux…",ui\00_message\npc\base\n1017.gmd,\npc\n101
 casque ? Ça faisait trois jours que je mangeais
 ma Marmite par les trous des yeux…"
 0,,"夜や雨天は、普段とは違う魔物が現れる
-ま、外に出る時は天候も気をつけることだ","La nuit et la pluie attirent des créatures
-inhabituelles. Regarde le ciel
-avant de voyager.",ui\00_message\npc\base\n1017.gmd,\npc\n1017.arc,n1017.arc,7,Logan,Incidental Dialogue,"La nuit et la pluie attirent des créatures
-inhabituelles. Regarde le ciel
-avant de voyager."
+ま、外に出る時は天候も気をつけることだ","Appelle moi Sydney. Tu sais apparemment il existe
+une arme légendaire appelée « La louche »
+j'aimerais bien pouvoir la manier.",ui\00_message\npc\base\n1017.gmd,\npc\n1017.arc,n1017.arc,7,Logan,Incidental Dialogue,"Appelle moi Sydney. Tu sais apparemment il existe
+une arme légendaire appelée « La louche »
+j'aimerais bien pouvoir la manier."
 0,,"エントリーは歓迎するが、お前は先になすべき
 ミッションがあるみたいだな
 そちらを終わらせるか、取り消してから
@@ -196808,25 +196807,36 @@ the future is built piece by piece.",ui\00_message\quest\q60200008.gmd,\quest\q6
 また新しい場所の調査依頼があるんだが
 例に漏れず、前回よりも難易度が上がっている","Hey, still hitting those dungeon chests?
 Got a new location for you to scout—
-and like always, it's tougher than last time.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,0,Isaac,Quest Dialogue,
+and like always, it's tougher than last time.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,0,Isaac,Quest Dialogue,"Hé, tu examines toujours les coffres des
+donjons ? J'ai un nouveau lieu à te faire
+explorer. Comme toujours, ce sera plus
+difficile que la dernière fois."
 0,,"腕に自信が無ければ、力を蓄えてからにしろ
 キャンセルしたければ《クエスト破棄》で
 いつでも無かったことにしてもいいんだ","If you lack confidence, build up your
 strength first. The Cancel Quest
 option lets you wipe the slate
-clean anytime.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,1,Isaac,Quest Dialogue,
+clean anytime.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,1,Isaac,Quest Dialogue,"Si tu ne t'en sens pas capable, prends
+d'abord le temps de te renforcer. Tu peux
+annuler la quête à tout moment avec
+l'option d'abandon de quête."
 0,,"なに、俺も依頼も逃げやしない
 何事にもタイミングってのがあるからな
 もちろん、それを見極めるのはお前自身だ","Don't worry, I won't withdraw the
 request. Everything has its proper
 time—and judging that moment
-is your call to make.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,2,Isaac,Quest Dialogue,
+is your call to make.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,2,Isaac,Quest Dialogue,"Ne t'inquiète pas, ma demande ne va pas
+disparaître. Chaque chose en son temps ;
+c'est à toi de choisir le bon moment."
 0,,"やることは前回と同じで、最奥の宝箱の調査だ
 もうお決まりのパターンになってるから
 お前も薄々予感してただろ？","What you need to do is the same as last time: 
 investigate the treasure chest in the deepest part. 
 It's become such a routine by now, 
-you probably had a hunch, right?",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,3,Isaac,Quest Dialogue,
+you probably had a hunch, right?",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,3,Isaac,Quest Dialogue,"Comme la dernière fois, tu dois examiner
+le coffre au plus profond du donjon.
+C'est devenu une habitude ; tu devais
+t'en douter, non ?"
 0,,"今回の調査地候補は
 魔赤島の《滝鳴洞穴》
 　　　　《菌糸の襲窟》
@@ -196834,17 +196844,25 @@ you probably had a hunch, right?",ui\00_message\quest\q60200009.gmd,\quest\q6020
 Bloodbane Isle's 
 Echo Cascade Cavern
  & Fungal Colony Caves
-and Deenan's Soaring Sky Terrace",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,4,Isaac,Quest Dialogue,
+and Deenan's Soaring Sky Terrace",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,4,Isaac,Quest Dialogue,"Cette fois, cinq lieux sont proposés :
+Echo Cascade Cavern et Fungal Colony
+Caves, sur Bloodbane Isle, ainsi que
+Soaring Sky Terrace, à Deenan."
 0,,"ダウにある《見捨てられた井戸》
 メルゴダにある《秘匿の実験場》
 この５ヶ所だ","The Forsaken Well in Dowe, 
 and the Hidden Observatory in Mergoda.
-These are the five locations.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,5,Isaac,Quest Dialogue,
+These are the five locations.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,5,Isaac,Quest Dialogue,"Forsaken Well, à Dowe, et Hidden
+Observatory, à Mergoda. Voilà les cinq
+lieux à explorer."
 0,,"ここでは前回の３ヶ所よりも、よりランクの高い
 素材が採れるって噂だぜ
 当然、魔物もそれなりの強さだが、な","Rumor has it these yield higher-rank materials
 than the previous three locations. Of course,
-the enemies match that strength, but hey.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,6,Isaac,Quest Dialogue,
+the enemies match that strength, but hey.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,6,Isaac,Quest Dialogue,"On raconte qu'on y trouve des matériaux
+de rang supérieur à ceux des trois lieux
+précédents. Évidemment, les monstres
+sont aussi plus puissants."
 0,,"５ヶ所のうち、１ヶ所の宝箱を調査できたら
 俺のところに報告にきてくれ","Quand tu auras examiné l'un des cinq coffres, viens
 me faire ton rapport.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,7,Isaac,Quest Dialogue,"Quand tu auras examiné l'un des cinq coffres, viens
@@ -196853,23 +196871,32 @@ me faire ton rapport."
 これからいう５ヶ所ある調査地候補の中から
 １ヶ所を選んで最奥の宝箱を調べてこい","Listen, I'll explain again. From the five
 survey candidates I'll mention, choose one
-and investigate its deepest chest.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,8,Isaac,Quest Dialogue,
+and investigate its deepest chest.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,8,Isaac,Quest Dialogue,"Bon, je réexplique. Parmi les cinq lieux
+que je vais citer, choisis-en un et
+examine le coffre tout au fond."
 0,,"魔赤島の《滝鳴洞穴》
 　　　　《菌糸の襲窟》
 ディナンにある《飛天のテラス》","Bloodbane Isle's Echo Cascade Cavern
 
 and Fungal Colony Caves, 
-and Deenan's Soaring Sky Terrace.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,9,Isaac,Quest Dialogue,
+and Deenan's Soaring Sky Terrace.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,9,Isaac,Quest Dialogue,"Echo Cascade Cavern et Fungal Colony
+Caves, sur Bloodbane Isle, puis
+Soaring Sky Terrace, à Deenan."
 0,,"ダウにある《見捨てられた井戸》
 メルゴダにある《秘匿の実験場》
 この５ヶ所だ","The Forsaken Well in Dowe, 
 and the Hidden Observatory in Mergoda.
-These are the five locations.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,10,Isaac,Quest Dialogue,
+These are the five locations.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,10,Isaac,Quest Dialogue,"Forsaken Well, à Dowe, et Hidden
+Observatory, à Mergoda. Voilà les cinq
+lieux à explorer."
 0,,"ここでは前回の３ヶ所よりも、よりランクの高い
 素材が採れるって噂だぜ
 当然、魔物もそれなりの強さだが、な","Rumor has it these yield higher-rank materials
 than the previous three locations. Of course,
-the enemies match that strength, but hey.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,11,Isaac,Quest Dialogue,
+the enemies match that strength, but hey.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,11,Isaac,Quest Dialogue,"On raconte qu'on y trouve des matériaux
+de rang supérieur à ceux des trois lieux
+précédents. Évidemment, les monstres
+sont aussi plus puissants."
 0,,"５ヶ所のうち、１ヶ所の宝箱を調査できたら
 俺のところに報告にきてくれ","Quand tu auras examiné l'un des cinq coffres, viens
 me faire ton rapport.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,12,Isaac,Quest Dialogue,"Quand tu auras examiné l'un des cinq coffres, viens
@@ -196878,23 +196905,32 @@ me faire ton rapport."
 その度胸が肝心なんだ
 いい目をするようになってきた――","Mission success comes easily now.
 That unshakable nerve is key—
-your combat sense is evolving.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,13,Isaac,Quest Dialogue,
+your combat sense is evolving.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,13,Isaac,Quest Dialogue,"Tu accomplis tes missions sans broncher.
+C'est ce courage qui compte.
+Ton regard a changé : tu as progressé."
 0,,"《スポット情報》を見れば
 どのダンジョンにどの素材があるかを
 確認できるのは――もう覚えたな？","You can check which dungeon has which
 materials in Spot Info—you've already
-memorized that, right?",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,14,Isaac,Quest Dialogue,
+memorized that, right?",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,14,Isaac,Quest Dialogue,"Dans « Spot Info », tu peux vérifier
+quels matériaux se trouvent dans chaque
+donjon. Tu t'en souviens, n'est-ce pas ?"
 0,,"今までダンジョンに潜り続けた成果は
 経験値として、もしくは装備品となって
 お前の糧になっているはずだ","The time you've spent delving dungeons
 has borne fruit—whether in experience
 or newfound gear, it's all fueled
-your growth.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,15,Isaac,Quest Dialogue,
+your growth.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,15,Isaac,Quest Dialogue,"Toutes tes explorations de donjons
+t'ont fait progresser, grâce à
+l'expérience acquise et aux nouveaux
+équipements obtenus."
 0,,"腕試しとして
 エクストリームミッションは最適かもな
 気が向いたら参戦してみるといい","Extreme Missions might be perfect
 for testing your skills. You should
-join if you feel like it.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,16,Isaac,Quest Dialogue,
+join if you feel like it.",ui\00_message\quest\q60200009.gmd,\quest\q60200009.arc,q60200009.arc,16,Isaac,Quest Dialogue,"Les Extreme Missions sont parfaites
+pour mettre tes capacités à l'épreuve.
+Essaie-les si le cœur t'en dit."
 0,,"フィンダムを調査中のガルドリン達から
 報告が来ているようだ","It seems we've received a report from
 Gurdolin and the others investigating Phindym.",ui\00_message\quest\q60200010.gmd,\quest\q60200010.arc,q60200010.arc,0,Joseph,Quest Dialogue,
