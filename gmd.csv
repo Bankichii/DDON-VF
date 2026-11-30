@@ -305054,7 +305054,7 @@ ne peuvent pas être acceptées, car elles sont verrouillées."
 16,msg_ShopTitle_Charges16,無制限で利用可能！,Reapprovisionnement illimite disponible !,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,16,,Shop,Reapprovisionnement illimite disponible !
 17,msg_ShopTitle_Charges17,取引成立後のロック時間短縮！,Limite de duree des annonces au bazar supprimee !,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17,,Shop,Limite de duree des annonces au bazar supprimee !
 18,msg_ShopTitle_Charges18,%s,%s,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,18,,Shop,%s
-19,msg_ShopTitle_Charges19,冒険パスポート,Traduction FR par Bankichi,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,19,,Shop,Traduction FR par Bankichi
+19,msg_ShopTitle_Charges19,冒険パスポート,Passeport d'aventure,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,19,,Shop,Passeport d'aventure
 20,msg_ShopTitle_Charges20,報酬サポートコース,Programme de soutien aux recompenses,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,20,,Shop,Programme de soutien aux recompenses
 21,msg_ShopTitle_Charges21,成長サポートコース,Programme de soutien a la progression,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,21,,Shop,Programme de soutien a la progression
 22,msg_ShopTitle_Charges22,アクションサポートコース,Programme de soutien aux actions,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,22,,Shop,Programme de soutien aux actions
@@ -308798,8 +308798,8 @@ de débloquer ce Portcrystal."
 137,common_hyphen_big,－,－,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,137,,,－
 63,common_indicator_lestania,GT,GT,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,63,,,GT
 63,common_indicator_lestania,GT,GT,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,63,,,GT
-66,common_indicator_lobby,World,Channel,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,66,,,Channel
-66,common_indicator_lobby,World,Channel,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,66,,,Channel
+66,common_indicator_lobby,World,Ch.,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,66,,,Ch.
+66,common_indicator_lobby,World,Ch.,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,66,,,Ch.
 64,common_indicator_local,LT,LT,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,64,,,LT
 64,common_indicator_local,LT,LT,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,64,,,LT
 68,common_indicator_saving,セーブ中,Enregistrement,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,68,,,Enregistrement
@@ -312774,7 +312774,7 @@ tactiques !"
 204,OPTION_MSG_COURSE_DISP,発動中の<OPCS>のプレートを表示する,Afficher la plaque <OPCS> actuelle,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,204,,,Afficher la plaque <OPCS> actuelle
 73,OPTION_MSG_CSPEED_KAYBOARD,キーボードのカメラ回転速度,Vitesse de caméra,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,73,,,Vitesse de caméra
 72,OPTION_MSG_CSPEED_PAD,右スティックのカメラ回転速度,Vitesse de caméra,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,72,,,Vitesse de caméra
-200,OPTION_MSG_CTGR,Category,Categorie,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,200,,,Categorie
+200,OPTION_MSG_CTGR,Category,Configuration systeme,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,200,,,Configuration systeme
 26,OPTION_MSG_DFORMAT_JPEG,JPEG,JPEG,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,26,,,JPEG
 100,OPTION_MSG_DISPTARGET,頭上表示の表示範囲,Affichage des noms au-dessus des personnages,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,100,,,Affichage des noms au-dessus des personnages
 314,OPTION_MSG_EFFECT_LOAD,同時表示するエフェクトの量,Limite,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,314,,,Limite
@@ -312989,10 +312989,10 @@ l'utilisation de la mini-carte"
 230,OPTION_MSG_TEXTURE_RESOLUTION,テクスチャ解像度,Résolution des textures,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,230,,,Résolution des textures
 111,OPTION_MSG_TIME,時間を表示する,Afficher l'heure,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,111,,,Afficher l'heure
 112,OPTION_MSG_TIMETYPE,表示時間の設定,Fuseau horaire,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,112,,,Fuseau horaire
-37,OPTION_MSG_TITLE_M_TITLE00,Device Config,Configuration systeme,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,37,,,Configuration systeme
-38,OPTION_MSG_TITLE_M_TITLE01,デバイス設定,13/09/26,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,38,,,13/09/26
-38,OPTION_MSG_TITLE_M_TITLE01,デバイス設定,13/09/26,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,38,,,13/09/26
-38,OPTION_MSG_TITLE_M_TITLE01,デバイス設定,13/09/26,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,38,,,13/09/26
+37,OPTION_MSG_TITLE_M_TITLE00,Device Config,Traduction VF par Bankichi - Version : 4.0.0,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,37,,,Traduction VF par Bankichi - Version : 4.0.0
+38,OPTION_MSG_TITLE_M_TITLE01,デバイス設定,,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,38,,,
+38,OPTION_MSG_TITLE_M_TITLE01,デバイス設定,,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,38,,,
+38,OPTION_MSG_TITLE_M_TITLE01,デバイス設定,,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,38,,,
 39,OPTION_MSG_TITLE_M_TITLE02,Game Config,Options,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,39,,,Options
 40,OPTION_MSG_TITLE_M_TITLE03,ゲーム設定,Configuration du jeu,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,40,,,Configuration du jeu
 24,OPTION_MSG_TUTORIAL_POP,チュートリアル発生時にポップアップを表示する,Afficher les fenêtres de tutoriel,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,24,,,Afficher les fenêtres de tutoriel
