@@ -79046,27 +79046,41 @@ ou pendant une inscription en Quick Party."
 0,,ある覚者の記録,Journal d'un Arisen.,ui\00_message\examine_message\stage\stage_examine_st2000.gmd,\stage\st2000\st2000.arc,st2000.arc,1,,Bitterblack Maze Cove Stage Examine,Journal d'un Arisen.
 0,,"ここは、元いた世界から隔絶された世界
 何者かが創り出した呪われし迷宮","Ce lieu est un monde coupé du nôtre,
-un labyrinthe maudit, façonné par une main inconnue.",ui\00_message\examine_message\stage\stage_examine_st2000.gmd,\stage\st2000\st2000.arc,st2000.arc,2,,Bitterblack Maze Cove Stage Examine,"Ce lieu est un monde coupé du nôtre,
-un labyrinthe maudit, façonné par une main inconnue."
+un labyrinthe maudit, façonné
+par une main inconnue.",ui\00_message\examine_message\stage\stage_examine_st2000.gmd,\stage\st2000\st2000.arc,st2000.arc,2,,Bitterblack Maze Cove Stage Examine,"Ce lieu est un monde coupé du nôtre,
+un labyrinthe maudit, façonné
+par une main inconnue."
 0,,"迷宮では今までのレベルはなくなり
 すべての者がレベル1からの探索となる
 装備もまた迷宮内で手に入れたものを
-装備することになる","Dans ce labyrinthe, les niveaux précédemment acquis
-ne comptent plus : chacun doit reprendre l'exploration au niveau 1.
-Seuls les objets trouvés ici pourront être équipés.",ui\00_message\examine_message\stage\stage_examine_st2000.gmd,\stage\st2000\st2000.arc,st2000.arc,3,,Bitterblack Maze Cove Stage Examine,"Dans ce labyrinthe, les niveaux précédemment acquis
-ne comptent plus : chacun doit reprendre l'exploration au niveau 1.
-Seuls les objets trouvés ici pourront être équipés."
+装備することになる","Dans ce labyrinthe, les niveaux
+précédemment acquis ne comptent plus :
+chacun doit reprendre l'exploration
+au niveau 1.
+Seuls les objets trouvés ici pourront
+être équipés.",ui\00_message\examine_message\stage\stage_examine_st2000.gmd,\stage\st2000\st2000.arc,st2000.arc,3,,Bitterblack Maze Cove Stage Examine,"Dans ce labyrinthe, les niveaux
+précédemment acquis ne comptent plus :
+chacun doit reprendre l'exploration
+au niveau 1.
+Seuls les objets trouvés ici pourront
+être équipés."
 0,,"しかし、迷宮を踏破していくことで
 ここでしか手に入らない、希少な品が手に入る
 ""特別な印""を使うことで
 自分にとって不必要な装具の効果を封印したり
-持ち帰ることもできるようだ","En explorant ce labyrinthe, tu peux toutefois obtenir
-des objets rares introuvables ailleurs.
-Grâce à une « marque spéciale », tu peux sceller
-les effets d'équipements inutiles ou les emporter avec toi.",ui\00_message\examine_message\stage\stage_examine_st2000.gmd,\stage\st2000\st2000.arc,st2000.arc,4,,Bitterblack Maze Cove Stage Examine,"En explorant ce labyrinthe, tu peux toutefois obtenir
-des objets rares introuvables ailleurs.
-Grâce à une « marque spéciale », tu peux sceller
-les effets d'équipements inutiles ou les emporter avec toi."
+持ち帰ることもできるようだ","En explorant ce labyrinthe, tu peux
+toutefois obtenir des objets rares
+introuvables ailleurs.
+Grâce à une « marque spéciale »,
+tu peux sceller les effets
+d'équipements inutiles ou les emporter
+avec toi.",ui\00_message\examine_message\stage\stage_examine_st2000.gmd,\stage\st2000\st2000.arc,st2000.arc,4,,Bitterblack Maze Cove Stage Examine,"En explorant ce labyrinthe, tu peux
+toutefois obtenir des objets rares
+introuvables ailleurs.
+Grâce à une « marque spéciale »,
+tu peux sceller les effets
+d'équipements inutiles ou les emporter
+avec toi."
 0,,"この呪われし迷宮は
 私をより強くする場所となるだろう――","Ce donjon maudit sera
 un lieu où je deviendrai plus puissant...",ui\00_message\examine_message\stage\stage_examine_st2000.gmd,\stage\st2000\st2000.arc,st2000.arc,5,,Bitterblack Maze Cove Stage Examine,"Ce donjon maudit sera
@@ -305040,7 +305054,7 @@ ne peuvent pas être acceptées, car elles sont verrouillées."
 16,msg_ShopTitle_Charges16,無制限で利用可能！,Reapprovisionnement illimite disponible !,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,16,,Shop,Reapprovisionnement illimite disponible !
 17,msg_ShopTitle_Charges17,取引成立後のロック時間短縮！,Limite de duree des annonces au bazar supprimee !,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17,,Shop,Limite de duree des annonces au bazar supprimee !
 18,msg_ShopTitle_Charges18,%s,%s,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,18,,Shop,%s
-19,msg_ShopTitle_Charges19,冒険パスポート,Passeport d'aventure,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,19,,Shop,Passeport d'aventure
+19,msg_ShopTitle_Charges19,冒険パスポート,Traduction FR par Bankichi,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,19,,Shop,Traduction FR par Bankichi
 20,msg_ShopTitle_Charges20,報酬サポートコース,Programme de soutien aux recompenses,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,20,,Shop,Programme de soutien aux recompenses
 21,msg_ShopTitle_Charges21,成長サポートコース,Programme de soutien a la progression,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,21,,Shop,Programme de soutien a la progression
 22,msg_ShopTitle_Charges22,アクションサポートコース,Programme de soutien aux actions,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,22,,Shop,Programme de soutien aux actions
